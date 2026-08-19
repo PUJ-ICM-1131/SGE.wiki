@@ -16,6 +16,12 @@ App para que el administrador de una finca ganadera lechera registre ingresos y 
 * **Juan Diego Funeme**
 
 ---
+## 📌 Entrega 0 - Presentación propuesta
+
+**PDF:**
+[Lean Canvas presentation deck.pdf](https://github.com/user-attachments/files/31202711/Lean.Canvas.presentation.deck.pdf)
+
+---
 
 ## 📖 Tabla de Contenidos
 
