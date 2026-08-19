@@ -33,7 +33,26 @@ App para que el administrador de una finca ganadera lechera registre ingresos y 
 
 Aplicación móvil orientada a digitalizar el control financiero de fincas ganaderas lecheras, permitiendo un registro ágil de ingresos/egresos y visualización del balance en tiempo real.
 
+---
+
+## 📊 Lean Canvas
+
+*Versión 2 · Inspecciones + animales geolocalizados | OCR on-device + Nominatim*
+
+| 1. Problema | 4. Solución | 3. Propuesta de Valor Única | 9. Ventaja Especial | 2. Segmento de Clientes |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Control financiero manual:** En cuadernos de papel; sin totales, ni historial, ni reportes.<br><br>**2. Cero coordinación digital:** Sin sincronización entre propietario y trabajadores.<br><br>**3. Sin registro geolocalizado:** No hay trazabilidad de ganado ni de inspecciones en campo.<br><br>**4. Contactos dispersos:** Información clave no vinculada a la operación.<br><br>*(Alt. existentes: Cuaderno físico, Excel móvil, apps finanzas personales).* | **1. Registro digital:** Ingresos y egresos con categorías lecheras.<br><br>**2. Multi-usuario:** Roles (Propietario/Trabajador) en tiempo real.<br><br>**3. GPS e Inspecciones:** Recorridos en vivo + fotos geolocalizadas.<br><br>**4. Directorio & Alertas:** Contactos y recordatorios recurrentes.<br><br>**5. OCR on-device:** Foto de cuaderno a datos estructurados. | *"Control financiero y operativo de tu finca desde el celular — diseñado para el campo, no para la oficina."*<br><br>• Simple (flujos de 3 pasos).<br>• Offline-first.<br>• Completa (finanzas + campo). | **• Dominio específico:** Categorías financieras validadas con ganaderos colombianos.<br><br>**• OCR gratuito:** Procesamiento en dispositivo (ML Kit) sin costo por uso.<br><br>**• Offline-first:** Caché local con Room para zonas sin cobertura. | **Primario:** Propietarios de fincas ganaderas lecheras pequeñas/medianas (10–100 cabezas en Colombia).<br><br>**Secundario:** Trabajadores de campo que registran operaciones diarias.<br><br>**Early adopters:** Administradores con smartphone que siguen en cuaderno por falta de app adecuada. |
+
+| 8. Métricas Clave | 5. Canales |
+| :--- | :--- |
+| • Transacciones registradas por semana vs. cuaderno.<br>• Tiempo promedio entre transacción y registro.<br>• Animales registrados con foto y ubicación GPS.<br>• Tasa de adopción de trabajadores por finca. | • Google Play Store.<br>• Cooperativas lecheras y asociaciones ganaderas.<br>• Extensionistas agrícolas (asistencia técnica rural).<br>• Recomendación voz a voz en comunidades rurales. |
+
+| 7. Estructura de Costos | 6. Fuentes de Ingreso |
+| :--- | :--- |
+| • Desarrollo (Equipo académico).<br>• Firebase (Free tier).<br>• ML Kit OCR (Gratuito on-device).<br>• Google Maps SDK (Free tier).<br>• Nominatim API (Geocoding inverso gratuito). | *(Proyecto académico sin foco comercial)*<br><br>• Modelo freemium (funcionalidades base gratuitas).<br>• Compra in-app para funciones avanzadas (reportes PDF). |
+
 * **Estado actual:** En fase de diseño y arquitectura.
+
 
 ---
 
