@@ -8,14 +8,13 @@ App para que el administrador de una finca ganadera lechera registre ingresos y 
 
 ## 👥 Equipo de Trabajo
 
-**Grupo:** 
-
 * **Samuel Bonilla**
 * **Rafael Held**
 * **Jonathan Martinez**
 * **Juan Diego Funeme**
 
 ---
+
 ## 📌 Entrega 0 - Presentación propuesta
 
 **PDF:**
@@ -23,25 +22,27 @@ App para que el administrador de una finca ganadera lechera registre ingresos y 
 
 ---
 
-## 📖 Tabla de Contenidos
+## 📖 Tabla de Contenidos y Documentos del Repositorio
 
-1. [Definición del Proyecto y Requisitos](#1-definición-del-proyecto-y-requisitos)
-2. [Historias de Usuario](#2-historias-de-usuario)
-3. [Casos de Uso y UML](#3-casos-de-uso-y-uml)
-4. [Arquitectura del Sistema](#4-arquitectura-del-sistema)
-5. [Modelo de Datos](#5-modelo-de-datos)
-6. [Plan Scrum y Cronograma](#6-plan-scrum-y-cronograma)
-7. [Plan de Pruebas](#7-plan-de-pruebas)
+1. [📂 1. Definición del Proyecto y Requisitos](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/1-definicion-y-requisitos)
+2. [📂 2. Historias de Usuario](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/2-historias-usuario)
+3. [📂 3. Casos de Uso y UML](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/3-casos-uso-uml)
+4. [📂 4. Arquitectura del Sistema](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/4-arquitectura)
+5. [📂 5. Modelo de Datos](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/5-modelo-datos)
+6. [📂 6. Plan Scrum](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/6-plan-scrum)
+7. [📂 7. Cronograma](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/7-cronograma)
+8. [📂 8. Plan de Pruebas](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/8-plan-pruebas)
+9. [📂 9. Documentación Final](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/9-documentacion-final)
 
 ---
 
 ## 📌 1. Definición del Proyecto y Requisitos
 
+📁 **Ver archivos en el repositorio:** [docs/1-definicion-y-requisitos](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/1-definicion-y-requisitos)
+
 Aplicación móvil orientada a digitalizar el control financiero de fincas ganaderas lecheras, permitiendo un registro ágil de ingresos/egresos y visualización del balance en tiempo real.
 
----
-
-## 📊 Lean Canvas
+### 📊 Lean Canvas
 
 *Versión 2 · Inspecciones + animales geolocalizados | OCR on-device + Nominatim*
 
@@ -57,12 +58,11 @@ Aplicación móvil orientada a digitalizar el control financiero de fincas ganad
 | :--- | :--- |
 | • Desarrollo (Equipo académico).<br>• Firebase (Free tier).<br>• ML Kit OCR (Gratuito on-device).<br>• Google Maps SDK (Free tier).<br>• Nominatim API (Geocoding inverso gratuito). | *(Proyecto académico sin foco comercial)*<br><br>• Modelo freemium (funcionalidades base gratuitas).<br>• Compra in-app para funciones avanzadas (reportes PDF). |
 
-* **Estado actual:** En fase de diseño y arquitectura.
-
-
 ---
 
 ## 👤 2. Historias de Usuario
+
+📁 **Ver archivos en el repositorio:** [docs/2-historias-usuario](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/2-historias-usuario)
 
 Definición de las funcionalidades desde la perspectiva del administrador de la finca (criterios de aceptación y prioridades).
 
@@ -70,11 +70,15 @@ Definición de las funcionalidades desde la perspectiva del administrador de la 
 
 ## 📐 3. Casos de Uso y UML
 
+📁 **Ver archivos en el repositorio:** [docs/3-casos-uso-uml](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/3-casos-uso-uml)
+
 Diagramas del sistema que detallan los actores, interacción de módulos y diagramas de clases/secuencia.
 
 ---
 
 ## 🏗️ 4. Arquitectura del Sistema
+
+📁 **Ver archivos en el repositorio:** [docs/4-arquitectura](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/4-arquitectura)
 
 Estructura técnica de la aplicación móvil (patrones de diseño, separación en capas y principios SOLID / DIP).
 
@@ -82,16 +86,24 @@ Estructura técnica de la aplicación móvil (patrones de diseño, separación e
 
 ## 🗄️ 5. Modelo de Datos
 
+📁 **Ver archivos en el repositorio:** [docs/5-modelo-datos](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/5-modelo-datos)
+
 Esquema de la base de datos, entidades principales (Transacciones, Ingresos, Egresos, Categorías, etc.) y sus relaciones.
 
 ---
 
 ## 📅 6. Plan Scrum y Cronograma
 
+📁 **Ver archivos en el repositorio:**
+* **Plan Scrum:** [docs/6-plan-scrum](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/6-plan-scrum)
+* **Cronograma:** [docs/7-cronograma](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/7-cronograma)
+
 Organización de Sprints, backlog del producto y cronograma de entregas del proyecto.
 
 ---
 
 ## 🧪 7. Plan de Pruebas
+
+📁 **Ver archivos en el repositorio:** [docs/8-plan-pruebas](https://github.com/PUJ-ICM-1131/SGE/tree/main/docs/8-plan-pruebas)
 
 Estrategia de pruebas unitarias, de integración y de interfaz para garantizar la estabilidad del sistema.
